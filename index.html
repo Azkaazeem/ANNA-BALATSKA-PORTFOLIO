@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anna Balatska — Data Scientist, AI Product Manager &amp; Kaggle Grandmaster</title>
+  <meta name="description" content="Clean portfolio of Anna Balatska — Data Scientist & AI Product Manager at StrataScratch, Founder of MintQuery, and Kaggle Notebooks Grandmaster." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="styles.css?v=8" />
+</head>
+<body>
+  <!-- 1-Type Scaling Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Grid & Soft Lime Ambient -->
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- Clean Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo">
+        ANNA<span class="lime-text">BALATSKA</span>.
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#work">Portfolio</a>
+        <a href="#history">History</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-ui btn-outline-ui" id="openPitchModalBtn">Pitch Deck</button>
+        <button type="button" class="menu-circle-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#work">Portfolio</a>
+      <a href="#history">History</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Clean 2-Column Hero (Ryan Nova Style) -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="hero-eyebrow gs-hero">
+            <span class="eyebrow-line"></span>
+            <span>HELLO, I'M</span>
+          </div>
+
+          <h1 class="hero-title gs-hero">
+            ANNA<br />
+            <span class="lime-text">BALATSKA</span>
+          </h1>
+
+          <p class="hero-desc gs-hero">
+            Data Scientist &amp; AI Product Manager at <strong>StrataScratch</strong>, Founder of <strong>MintQuery</strong>, and 1st female <strong>Kaggle Notebooks Grandmaster</strong> from Ukraine (#29 globally).
+          </p>
+
+          <div class="hero-ctas gs-hero">
+            <a href="#work" class="btn-ui btn-lime-ui">MY PORTFOLIO</a>
+            <button type="button" class="btn-ui btn-outline-ui" id="openContactModalBtn">HIRE / PITCH</button>
+          </div>
+        </div>
+
+        <div class="hero-right gs-hero-visual">
+          <div class="hero-portrait-stage" id="heroParallax">
+            <div class="hero-lime-aura" aria-hidden="true"></div>
+            <div class="hero-circle-img">
+              <img src="assets/images/anna-linkedin.jpg?v=7" alt="Anna Balatska" />
+            </div>
+
+            <!-- Floating Clean Tech Badges -->
+            <div class="float-badge b-1"><span>PY</span><small>Python</small></div>
+            <div class="float-badge b-2"><span>PT</span><small>PyTorch</small></div>
+            <div class="float-badge b-3"><span>XG</span><small>XGBoost</small></div>
+            <div class="float-badge b-4"><span>SQL</span><small>MintQuery</small></div>
+            <div class="float-badge b-5"><span>NLP</span><small>Text AI</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section class="section-pad section-alt" id="about">
+      <div class="container about-grid">
+        <div class="about-photo-wrap gs-fade-up">
+          <div class="corner-frame">
+            <img src="assets/images/anna-linkedin.jpg?v=7" alt="Anna Balatska Headshot" />
+            <div class="corner-tag">kaggle.com/annastasy</div>
+          </div>
+        </div>
+
+        <div class="about-content gs-fade-up">
+          <span class="section-eyebrow">WHO I AM</span>
+          <h2 class="section-title">ABOUT <span class="lime-text">ME</span></h2>
+          <p class="section-copy">
+            I bridge rigorous machine learning research with practical AI product execution — turning complex datasets into high-precision models, NLP pipelines, and intuitive user products.
+          </p>
+
+          <div class="info-mini-grid">
+            <div><span class="lime-text">●</span> Role: <strong>AI PM &amp; Data Scientist</strong></div>
+            <div><span class="lime-text">●</span> Company: <strong>StrataScratch</strong></div>
+            <div><span class="lime-text">●</span> Founder: <strong>MintQuery.app</strong></div>
+            <div><span class="lime-text">●</span> Origin: <strong>Ukraine · Remote Ready</strong></div>
+          </div>
+
+          <!-- Smooth Counting Stat Cards -->
+          <div class="about-stats-row gs-stagger-group">
+            <div class="stat-box">
+              <span class="stat-val gs-count" data-target="29" data-prefix="#" data-decimals="0">#29</span>
+              <span class="stat-lbl">KAGGLE GLOBAL</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val gs-count" data-target="28" data-suffix="+" data-decimals="0">28+</span>
+              <span class="stat-lbl">GITHUB REPOS</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val gs-count" data-target="99.5" data-suffix="%" data-decimals="1">99.5%</span>
+              <span class="stat-lbl">CNN ACCURACY</span>
+            </div>
+          </div>
+
+          <div class="about-btns">
+            <a href="https://www.linkedin.com/in/anna-balatska" target="_blank" rel="noopener noreferrer" class="btn-ui btn-lime-ui">LINKEDIN ↗</a>
+            <a href="https://github.com/AnnaAnastasy" target="_blank" rel="noopener noreferrer" class="btn-ui btn-outline-ui">GITHUB ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. My Skills Section (Dual Progress Cards) -->
+    <section class="section-pad" id="skills">
+      <div class="container">
+        <div class="section-center-head gs-fade-up">
+          <span class="section-eyebrow">EXPERTISE</span>
+          <h2 class="section-title">MY <span class="lime-text">SKILLS</span></h2>
+          <p class="section-sub">Core machine learning, deep learning, and AI product capabilities.</p>
+        </div>
+
+        <div class="skills-two-col gs-fade-up">
+          <div class="skill-panel">
+            <div class="skill-watermark">ML &amp; AI</div>
+            <div class="skill-bars" id="skillsColLeft"></div>
+          </div>
+          <div class="skill-panel">
+            <div class="skill-watermark">DATA &amp; PM</div>
+            <div class="skill-bars" id="skillsColRight"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. My Services Section (Clean 6-Card Grid) -->
+    <section class="section-pad section-alt" id="services">
+      <div class="container">
+        <div class="section-center-head gs-fade-up">
+          <span class="section-eyebrow">WHAT I OFFER</span>
+          <h2 class="section-title">MY <span class="lime-text">SERVICES</span></h2>
+          <p class="section-sub">End-to-end ML engineering and AI product delivery.</p>
+        </div>
+
+        <div class="services-grid gs-stagger-group" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. My Portfolio Section (Slides + Filterable 3-Col Grid) -->
+    <section class="section-pad" id="work">
+      <div class="container">
+        <div class="section-center-head gs-fade-up">
+          <span class="section-eyebrow">SELECTED WORK</span>
+          <h2 class="section-title">MY <span class="lime-text">PORTFOLIO</span></h2>
+          <p class="section-sub">Real open-source ML pipelines, Kaggle Notebooks, and MintQuery.</p>
+        </div>
+
+        <!-- Flagship Showcase Slider -->
+        <div class="swiper flagship-swiper gs-fade-up">
+          <div class="swiper-wrapper" id="flagshipSlidesWrapper"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="portfolio-toolbar gs-fade-up">
+          <div class="filter-bar" role="tablist">
+            <button class="filter-pill active" data-filter="all" role="tab">Featured</button>
+            <button class="filter-pill" data-filter="product" role="tab">AI &amp; Products</button>
+            <button class="filter-pill" data-filter="nlp" role="tab">NLP &amp; Vision</button>
+            <button class="filter-pill" data-filter="ml" role="tab">Predictive ML</button>
+            <button class="filter-pill" data-filter="analytics" role="tab">Clustering</button>
+          </div>
+
+          <button class="btn-ui btn-outline-ui" id="toggleAllProjectsBtn" type="button">
+            <span>View All (9) →</span>
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Resume & History Section (2-Column Clean Timeline) -->
+    <section class="section-pad section-alt" id="history">
+      <div class="container">
+        <div class="section-center-head gs-fade-up">
+          <span class="section-eyebrow">CREDENTIALS</span>
+          <h2 class="section-title">EXPERIENCE &amp; <span class="lime-text">HISTORY</span></h2>
+        </div>
+
+        <div class="history-grid gs-fade-up">
+          <div class="history-col">
+            <h3 class="history-col-title">EXPERIENCE</h3>
+            <div class="timeline-list">
+              <div class="timeline-card">
+                <span class="tl-badge">CURRENT</span>
+                <h4>Data Scientist &amp; AI Product Manager</h4>
+                <p class="tl-org">StrataScratch</p>
+                <p class="tl-desc">Leading AI product strategy and data science interview &amp; learning workflows.</p>
+              </div>
+              <div class="timeline-card">
+                <span class="tl-badge">FOUNDER</span>
+                <h4>Founder &amp; Product Builder</h4>
+                <p class="tl-org">MintQuery (mintquery.app)</p>
+                <p class="tl-desc">Built an interactive browser-based SQL learning platform from 0 to 1.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="history-col">
+            <h3 class="history-col-title">MILESTONES</h3>
+            <div class="timeline-list">
+              <div class="timeline-card">
+                <span class="tl-badge">RANK #29 GLOBAL</span>
+                <h4>Kaggle Notebooks Grandmaster</h4>
+                <p class="tl-org">Kaggle · 1st Woman from Ukraine</p>
+                <p class="tl-desc">Recognized globally for high-impact EDA, NLP, and ensemble ML notebooks.</p>
+              </div>
+              <div class="timeline-card">
+                <span class="tl-badge">OPEN SOURCE</span>
+                <h4>28+ ML &amp; Deep Learning Repositories</h4>
+                <p class="tl-org">GitHub (@AnnaAnastasy)</p>
+                <p class="tl-desc">Published MNIST CNN (99.51%), Fraud Detection, and Healthcare ML pipelines.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section class="section-pad" id="contact">
+      <div class="container contact-wrap gs-fade-up">
+        <div class="section-center-head">
+          <span class="section-eyebrow">GET IN TOUCH</span>
+          <h2 class="section-title">LET'S BUILD <span class="lime-text">SOMETHING AMAZING</span></h2>
+          <p class="section-sub">Open for AI Product Management, Data Science leadership, and ML consulting.</p>
+        </div>
+
+        <form class="clean-contact-card" id="footerContactForm">
+          <div class="form-row-2">
+            <input type="text" id="fName" placeholder="Your Name" required />
+            <input type="email" id="fEmail" placeholder="Your Email" required />
+          </div>
+          <textarea id="fMsg" rows="4" placeholder="Tell Anna about your project or role..." required></textarea>
+          <div class="form-actions-row">
+            <button type="submit" class="btn-ui btn-lime-ui">SEND MESSAGE →</button>
+            <a href="https://www.linkedin.com/in/anna-balatska" target="_blank" rel="noopener noreferrer" class="btn-ui btn-outline-ui">CONNECT ON LINKEDIN ↗</a>
+          </div>
+          <p class="form-feedback" id="fFeedback"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 ANNA BALATSKA · DATA SCIENTIST &amp; AI PM</span>
+      <div class="footer-social-links">
+        <a href="https://www.linkedin.com/in/anna-balatska" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/AnnaAnastasy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.kaggle.com/annastasy" target="_blank" rel="noopener noreferrer">Kaggle</a>
+        <a href="https://mintquery.app" target="_blank" rel="noopener noreferrer">MintQuery</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal 1: Project Case Study -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close">✕</button>
+      <div class="modal-visual-wrap" id="modalVisualWrap"></div>
+      <div class="modal-body">
+        <div class="modal-meta-top">
+          <span class="modal-tag" id="modalCategory"></span>
+          <span class="modal-metric-pill" id="modalMetric"></span>
+        </div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <ul class="modal-highlights" id="modalHighlights"></ul>
+        <div class="modal-stack" id="modalStack"></div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Executive Pitch Deck -->
+  <div class="modal-overlay" id="pitchModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card modal-single">
+      <button class="modal-close" id="pitchCloseBtn" aria-label="Close">✕</button>
+      <div class="modal-body">
+        <span class="modal-tag">EXECUTIVE PITCH</span>
+        <h3 class="modal-title">Why Anna Balatska?</h3>
+        <p class="modal-desc">Kaggle Notebooks Grandmaster (#29) + StrataScratch AI PM + MintQuery Founder.</p>
+        <div class="pitch-grid">
+          <div class="pitch-box"><strong>01 · ML RIGOR</strong><p>99.51% CNN &amp; 0.994 ROC-AUC Fraud ML.</p></div>
+          <div class="pitch-box"><strong>02 · PRODUCT</strong><p>0-to-1 builder of MintQuery SQL app.</p></div>
+          <div class="pitch-box"><strong>03 · STACK</strong><p>PyTorch, XGBoost, NLP, SQL &amp; Python.</p></div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-ui btn-lime-ui" id="copyPitchBtn">COPY PITCH</button>
+          <a href="https://www.linkedin.com/in/anna-balatska" target="_blank" rel="noopener noreferrer" class="btn-ui btn-outline-ui">LINKEDIN ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Direct Contact -->
+  <div class="modal-overlay" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card modal-single">
+      <button class="modal-close" id="contactCloseBtn" aria-label="Close">✕</button>
+      <div class="modal-body">
+        <span class="modal-tag">DIRECT OUTREACH</span>
+        <h3 class="modal-title">Start a Conversation</h3>
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="contactName" placeholder="Your Name" required />
+          <input type="email" id="contactEmail" placeholder="Your Email" required />
+          <textarea id="contactMsg" rows="3" placeholder="Tell Anna about your project..." required></textarea>
+          <div class="modal-actions">
+            <button type="submit" class="btn-ui btn-lime-ui">SEND →</button>
+            <a href="https://www.linkedin.com/in/anna-balatska" target="_blank" rel="noopener noreferrer" class="btn-ui btn-outline-ui">LINKEDIN ↗</a>
+          </div>
+          <p class="form-feedback" id="formFeedback"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating AI Robot Agent Widget -->
+  <div class="chatbot-widget" id="chatbotWidget">
+    <div class="agent-tooltip" id="agentTooltip">
+      <span>Click here to ask anything about Anna, her ML models or projects.</span>
+      <button type="button" class="tooltip-dismiss" id="tooltipDismiss" aria-label="Dismiss tip">✕</button>
+    </div>
+
+    <button type="button" class="chatbot-robo-btn" id="chatbotToggle" aria-label="Open Anna AI Robot">
+      <span class="robo-ring"></span>
+      <svg class="robo-svg" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <line x1="18" y1="3" x2="18" y2="8" stroke="#C4FF00" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="18" cy="3" r="2" fill="#C4FF00"/>
+        <rect x="7" y="9" width="22" height="17" rx="6" fill="#14141B" stroke="#C4FF00" stroke-width="2"/>
+        <rect x="10.5" y="13.5" width="15" height="7" rx="3.5" fill="#060609"/>
+        <circle cx="14.5" cy="17" r="2" fill="#C4FF00"/>
+        <circle cx="21.5" cy="17" r="2" fill="#C4FF00"/>
+        <path d="M13 29H23" stroke="#C4FF00" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="robo-badge">AI AGENT</span>
+    </button>
+
+    <div class="chatbot-panel" id="chatbotPanel" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-avatar-wrap">
+          <img src="assets/images/anna-linkedin.jpg?v=7" alt="Anna AI" />
+          <span class="chat-online"></span>
+        </div>
+        <div>
+          <div class="chat-title">ANNA'S AI AGENT</div>
+          <div class="chat-sub">Ask about Kaggle, MintQuery &amp; ML</div>
+        </div>
+        <button type="button" class="chat-close" id="chatbotClose" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          Hi! I’m Anna’s AI Agent. Ask me about her <strong>Kaggle Grandmaster (#29)</strong> work, <strong>MintQuery</strong>, or ML repos!
+        </div>
+      </div>
+      <div class="chat-quick-chips" id="chatQuickChips">
+        <button type="button" data-q="Why hire Anna?">Why hire Anna?</button>
+        <button type="button" data-q="Top ML Projects">Top ML Projects</button>
+        <button type="button" data-q="MintQuery">MintQuery</button>
+        <button type="button" data-q="Kaggle Rank">Kaggle Rank</button>
+      </div>
+      <form class="chat-input-row" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Ask anything about Anna..." autocomplete="off" />
+        <button type="submit" aria-label="Send">→</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="app.js?v=7"></script>
+</body>
+</html>

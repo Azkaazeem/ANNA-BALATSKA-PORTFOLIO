@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bgM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="100%" stop-color="#14141D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgM)"/>
+  <circle cx="620" cy="140" r="150" fill="#C4FF00" opacity="0.08"/>
+
+  <!-- Sleek Dark Smartphone Frame -->
+  <g transform="translate(235, 58) rotate(-4 165 242)">
+    <rect x="0" y="0" width="330" height="484" rx="34" fill="#0D0D12" stroke="#C4FF00" stroke-width="2.5"/>
+    <rect x="14" y="14" width="302" height="456" rx="24" fill="#111118"/>
+    <rect x="115" y="24" width="100" height="10" rx="5" fill="#252532"/>
+
+    <text x="36" y="72" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">MintQuery</text>
+    <rect x="234" y="52" width="58" height="24" rx="12" fill="#C4FF00"/>
+    <text x="263" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#060609">SQL</text>
+
+    <!-- Streak Card -->
+    <rect x="34" y="96" width="262" height="86" rx="14" fill="#181822" stroke="#2B2B38"/>
+    <text x="52" y="122" font-family="JetBrains Mono, monospace" font-size="11" fill="#9CA3AF">DAILY SQL STREAK</text>
+    <text x="52" y="160" font-family="Anton, sans-serif" font-size="32" fill="#C4FF00">14 DAYS</text>
+    <circle cx="258" cy="139" r="20" fill="none" stroke="#C4FF00" stroke-width="4" stroke-dasharray="95 30"/>
+
+    <!-- SQL Code Block -->
+    <rect x="34" y="200" width="262" height="176" rx="14" fill="#07070A" stroke="#252530"/>
+    <text x="52" y="232" font-family="JetBrains Mono, monospace" font-size="12" fill="#C4FF00">SELECT u.name, COUNT(*)</text>
+    <text x="52" y="256" font-family="JetBrains Mono, monospace" font-size="12" fill="#FFFFFF">FROM users u</text>
+    <text x="52" y="280" font-family="JetBrains Mono, monospace" font-size="12" fill="#C4FF00">LEFT JOIN orders o</text>
+    <text x="52" y="304" font-family="JetBrains Mono, monospace" font-size="12" fill="#9CA3AF">  ON u.id = o.user_id</text>
+    <text x="52" y="328" font-family="JetBrains Mono, monospace" font-size="12" fill="#C4FF00">GROUP BY u.name</text>
+    <text x="52" y="352" font-family="JetBrains Mono, monospace" font-size="12" fill="#FFFFFF">HAVING COUNT(*) &gt;= 3;</text>
+
+    <!-- Run Query CTA -->
+    <rect x="34" y="396" width="262" height="44" rx="12" fill="#C4FF00"/>
+    <text x="165" y="423" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#060609">RUN QUERY →</text>
+  </g>
+</svg>
